@@ -8,7 +8,7 @@ authors = [{ "name" = "Ramona T", "email" = "ramona.t.dsa@pm.me" }]
 urls = { "source" = "https://github.com/MaineDSA/membership_dashboard" }
 dependencies = [
     "dash-bootstrap-components>=2.0.4",
-    "dash-bootstrap-templates>=3.0",
+    "dash-bootstrap-templates>=3.0.1",
     "dash>=4.4",
     "geopy>=2.5",
     "numpy>=2.5",
