@@ -59,7 +59,7 @@ test = [
 types = [
     "ty>=0.0.90",
     "pandas-stubs>=3.0",
-    "plotly-stubs>=0.1",
+    "plotly-stubs>=0.1.4",
     "types-tqdm>=4.70",
 ]
 
