@@ -4,14 +4,17 @@
 # https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 
 version: 2
-
 updates:
   - package-ecosystem: pip
     directory: /
     schedule:
-      interval: quarterly
+      interval: monthly
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: quarterly
+      interval: monthly
+    groups:
+      codeql-action:
+        patterns:
+          - 'github/codeql-action/*'
